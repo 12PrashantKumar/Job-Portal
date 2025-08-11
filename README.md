@@ -49,6 +49,3 @@ docker run -p 8080:8080 job-portal-backend
 
 ## Contributing
 Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
-
-## License
-MIT
